@@ -8,7 +8,7 @@ A browser-based rocket dodging game with:
 - Rebirth progression for long-term growth
 
 ## Run
-Open `/home/runner/work/rocket-game/rocket-game/index.html` in a browser.
+Open `index.html` in a browser from the repository root.
 
 ## Test
 ```bash
